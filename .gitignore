@@ -1,0 +1,13 @@
+.gradle
+.idea
+.kotlin
+gradle
+.gradle\
+.idea\
+.kotlin\
+gradle\
+widget.zip
+gradlew
+gradlew.bat
+build/
+.gradle/
